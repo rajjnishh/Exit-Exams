@@ -1,0 +1,6 @@
+{
+  "name": "STSDSD",
+  "description": "An Android application for maritime examination multiple-choice questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
